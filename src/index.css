@@ -1,0 +1,200 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Syne', 'Space Grotesk', system-ui, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+    /* Dynamic chapter theme tokens — smoothly morphed via JS */
+    --ink: #f4f2ec;
+    --ink-muted: rgba(244, 242, 236, 0.68);
+    --ink-soft: rgba(244, 242, 236, 0.42);
+    --surface: rgba(255, 255, 255, 0.06);
+    --surface-strong: rgba(255, 255, 255, 0.12);
+    --border-subtle: rgba(255, 255, 255, 0.14);
+    --accent: #dc392a;
+    --nav-bg: rgba(18, 18, 22, 0.42);
+    --grain-opacity: 0.075;
+    --halftone-opacity: 0.08;
+  }
+
+  [data-theme='light'] {
+    --ink: #1b1917;
+    --ink-muted: rgba(27, 25, 23, 0.72);
+    --ink-soft: rgba(27, 25, 23, 0.48);
+    --surface: rgba(27, 25, 23, 0.045);
+    --surface-strong: rgba(27, 25, 23, 0.09);
+    --border-subtle: rgba(27, 25, 23, 0.15);
+    --nav-bg: rgba(248, 246, 240, 0.56);
+    --grain-opacity: 0.055;
+    --halftone-opacity: 0.05;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    background-color: #141416;
+    color: var(--ink);
+    font-family: var(--font-sans);
+    scroll-behavior: auto;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    overflow-x: hidden;
+    background-color: transparent;
+    color: var(--ink);
+    transition: color 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  ::selection {
+    background: var(--accent);
+    color: #ffffff;
+  }
+}
+
+/* Display & utility typography */
+.font-display {
+  font-family: var(--font-display);
+}
+.font-grotesk {
+  font-family: 'Space Grotesk', var(--font-sans);
+}
+.font-mono-tech {
+  font-family: var(--font-mono);
+}
+
+/* Tactile editorial print & digital grain overlay */
+.grain-overlay {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.85'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 220px 220px;
+  opacity: var(--grain-opacity);
+  mix-blend-mode: overlay;
+  transition: opacity 0.8s ease;
+}
+
+/* Subtle organic halftone print dot pattern */
+.halftone-overlay {
+  background-image: radial-gradient(currentColor 0.85px, transparent 0.95px);
+  background-size: 16px 16px;
+  opacity: var(--halftone-opacity);
+  -webkit-mask-image: radial-gradient(ellipse 85% 75% at 50% 50%, transparent 25%, black 100%);
+  mask-image: radial-gradient(ellipse 85% 75% at 50% 50%, transparent 25%, black 100%);
+  transition: opacity 0.8s ease, color 0.6s ease;
+}
+
+/* Subtle paper texture for editorial warmth (Zorzal / Form) */
+.paper-texture {
+  background-image:
+    radial-gradient(rgba(134, 100, 73, 0.08) 1px, transparent 0),
+    radial-gradient(rgba(74, 51, 35, 0.04) 1px, transparent 0);
+  background-size: 26px 26px, 13px 13px;
+  background-position: 0 0, 6px 6px;
+}
+
+/* Architectural hairline grid for Atlas */
+.arch-grid {
+  background-image:
+    linear-gradient(to right, rgba(241, 238, 231, 0.065) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(241, 238, 231, 0.065) 1px, transparent 1px);
+  background-size: 84px 84px;
+}
+
+/* Smooth glass pill surface adapting to chapter theme */
+.theme-glass {
+  background: var(--nav-bg);
+  border: 1px solid var(--border-subtle);
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  transition: background-color 0.55s ease, border-color 0.55s ease, color 0.55s ease;
+}
+
+/* Project image frame micro-depth */
+.artwork-frame {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+  background: rgba(15, 15, 18, 0.08);
+  transition: border-color 0.45s ease, box-shadow 0.45s ease;
+}
+
+.artwork-frame:hover {
+  border-color: rgba(255, 255, 255, 0.34);
+}
+
+[data-theme='light'] .artwork-frame:hover {
+  border-color: rgba(27, 25, 23, 0.32);
+}
+
+/* Hide scrollbars cleanly inside horizontal strips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom studio scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(165, 163, 151, 0.42);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(165, 163, 151, 0.72);
+}
+
+/* Accessible focus ring */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* Subtle floating keyframes for editorial accents */
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translate3d(0, 0px, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(0, -14px, 0) rotate(1.5deg);
+  }
+}
+
+@keyframes pulseSoft {
+  0%, 100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.95;
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 9s ease-in-out infinite;
+}
+
+.animate-pulse-soft {
+  animation: pulseSoft 3.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-slow,
+  .animate-pulse-soft {
+    animation: none !important;
+  }
+  * {
+    scroll-behavior: auto !important;
+  }
+}

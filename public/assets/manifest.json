@@ -1,0 +1,420 @@
+{
+  "atlas": [
+    {
+      "src": "/assets/atlas/cartel-mockup.webp",
+      "name": "cartel mockup.jpg",
+      "slug": "cartel-mockup",
+      "w": 1800,
+      "h": 1016,
+      "alpha": false
+    },
+    {
+      "src": "/assets/atlas/cartel.webp",
+      "name": "cartel.jpg",
+      "slug": "cartel",
+      "w": 1800,
+      "h": 676,
+      "alpha": false
+    },
+    {
+      "src": "/assets/atlas/colores.webp",
+      "name": "colores.jpg",
+      "slug": "colores",
+      "w": 1800,
+      "h": 1403,
+      "alpha": false
+    },
+    {
+      "src": "/assets/atlas/hojas.webp",
+      "name": "hojas.jpg",
+      "slug": "hojas",
+      "w": 1800,
+      "h": 1790,
+      "alpha": false
+    },
+    {
+      "src": "/assets/atlas/logo-claro.png",
+      "name": "logo claro.png",
+      "slug": "logo-claro",
+      "w": 1400,
+      "h": 366,
+      "alpha": true
+    },
+    {
+      "src": "/assets/atlas/logo-oscuro.png",
+      "name": "logo oscuro.png",
+      "slug": "logo-oscuro",
+      "w": 1400,
+      "h": 368,
+      "alpha": true
+    },
+    {
+      "src": "/assets/atlas/portada-libro.webp",
+      "name": "portada libro.jpg",
+      "slug": "portada-libro",
+      "w": 1800,
+      "h": 1190,
+      "alpha": false
+    }
+  ],
+  "form": [
+    {
+      "src": "/assets/form/logo-claro.png",
+      "name": "logo claro.png",
+      "slug": "logo-claro",
+      "w": 962,
+      "h": 325,
+      "alpha": true
+    },
+    {
+      "src": "/assets/form/logo-oscuro.png",
+      "name": "logo oscuro.png",
+      "slug": "logo-oscuro",
+      "w": 962,
+      "h": 325,
+      "alpha": true
+    },
+    {
+      "src": "/assets/form/logos-con-fondo-difuminado.webp",
+      "name": "logos con fondo difuminado.jpg",
+      "slug": "logos-con-fondo-difuminado",
+      "w": 1800,
+      "h": 1090,
+      "alpha": false
+    },
+    {
+      "src": "/assets/form/logos-de-la-app.webp",
+      "name": "logos de la app.jpg",
+      "slug": "logos-de-la-app",
+      "w": 1800,
+      "h": 919,
+      "alpha": false
+    },
+    {
+      "src": "/assets/form/mockup-en-arqui.webp",
+      "name": "mockup en arqui.jpg",
+      "slug": "mockup-en-arqui",
+      "w": 1189,
+      "h": 1800,
+      "alpha": false
+    },
+    {
+      "src": "/assets/form/paleta-de-colores.webp",
+      "name": "paleta de colores.jpg",
+      "slug": "paleta-de-colores",
+      "w": 1800,
+      "h": 1197,
+      "alpha": false
+    },
+    {
+      "src": "/assets/form/tipografia.webp",
+      "name": "tipografia.jpg",
+      "slug": "tipografia",
+      "w": 1800,
+      "h": 1077,
+      "alpha": false
+    }
+  ],
+  "revo": [
+    {
+      "src": "/assets/revo/base.webp",
+      "name": "base.jpg",
+      "slug": "base",
+      "w": 1800,
+      "h": 1358,
+      "alpha": false
+    },
+    {
+      "src": "/assets/revo/blanco.webp",
+      "name": "blanco.jpg",
+      "slug": "blanco",
+      "w": 1800,
+      "h": 1371,
+      "alpha": false
+    },
+    {
+      "src": "/assets/revo/bolso.webp",
+      "name": "bolso.jpg",
+      "slug": "bolso",
+      "w": 1800,
+      "h": 1108,
+      "alpha": false
+    },
+    {
+      "src": "/assets/revo/caja.webp",
+      "name": "CAJA.jpg",
+      "slug": "caja",
+      "w": 1575,
+      "h": 1800,
+      "alpha": false
+    },
+    {
+      "src": "/assets/revo/cartel-afuera-club.webp",
+      "name": "CARTEL AFUERA CLUB.jpg",
+      "slug": "cartel-afuera-club",
+      "w": 1800,
+      "h": 1350,
+      "alpha": false
+    },
+    {
+      "src": "/assets/revo/espacio.webp",
+      "name": "espacio.jpg",
+      "slug": "espacio",
+      "w": 1800,
+      "h": 1371,
+      "alpha": false
+    },
+    {
+      "src": "/assets/revo/logo-revo-png-blanco.png",
+      "name": "logo revo png blanco.png",
+      "slug": "logo-revo-png-blanco",
+      "w": 1400,
+      "h": 499,
+      "alpha": true
+    },
+    {
+      "src": "/assets/revo/logo-revo-png-negro.png",
+      "name": "logo revo png negro.png",
+      "slug": "logo-revo-png-negro",
+      "w": 1400,
+      "h": 499,
+      "alpha": true
+    },
+    {
+      "src": "/assets/revo/logo-revo.webp",
+      "name": "logo revo.jpg",
+      "slug": "logo-revo",
+      "w": 1800,
+      "h": 1370,
+      "alpha": false
+    },
+    {
+      "src": "/assets/revo/mesa-de-trabajo1.webp",
+      "name": "Mesa de trabajo1.jpg",
+      "slug": "mesa-de-trabajo1",
+      "w": 1800,
+      "h": 1077,
+      "alpha": false
+    },
+    {
+      "src": "/assets/revo/mockup-botella.webp",
+      "name": "mockup botella.jpg",
+      "slug": "mockup-botella",
+      "w": 1400,
+      "h": 1800,
+      "alpha": false
+    },
+    {
+      "src": "/assets/revo/negro.webp",
+      "name": "negro.jpg",
+      "slug": "negro",
+      "w": 1800,
+      "h": 1371,
+      "alpha": false
+    },
+    {
+      "src": "/assets/revo/patron.webp",
+      "name": "patron.jpg",
+      "slug": "patron",
+      "w": 1800,
+      "h": 890,
+      "alpha": false
+    },
+    {
+      "src": "/assets/revo/pelota-enorme.webp",
+      "name": "pelota enorme.jpg",
+      "slug": "pelota-enorme",
+      "w": 1792,
+      "h": 1800,
+      "alpha": false
+    },
+    {
+      "src": "/assets/revo/pelota-normal.webp",
+      "name": "pelota normal.jpg",
+      "slug": "pelota-normal",
+      "w": 1800,
+      "h": 1116,
+      "alpha": false
+    },
+    {
+      "src": "/assets/revo/remera-mockup.webp",
+      "name": "remera mockup.jpg",
+      "slug": "remera-mockup",
+      "w": 1200,
+      "h": 1800,
+      "alpha": false
+    },
+    {
+      "src": "/assets/revo/tubo-pelota.webp",
+      "name": "tubo pelota.jpg",
+      "slug": "tubo-pelota",
+      "w": 1800,
+      "h": 1365,
+      "alpha": false
+    },
+    {
+      "src": "/assets/revo/ventanal.webp",
+      "name": "ventanal.jpg",
+      "slug": "ventanal",
+      "w": 1589,
+      "h": 1800,
+      "alpha": false
+    }
+  ],
+  "sundae": [
+    {
+      "src": "/assets/sundae/como-esta-armado.webp",
+      "name": "como esta armado.jpg",
+      "slug": "como-esta-armado",
+      "w": 1800,
+      "h": 1166,
+      "alpha": false
+    },
+    {
+      "src": "/assets/sundae/isotipo-azul.webp",
+      "name": "isotipo azul.jpg",
+      "slug": "isotipo-azul",
+      "w": 1800,
+      "h": 1336,
+      "alpha": false
+    },
+    {
+      "src": "/assets/sundae/isotipo-blanco.webp",
+      "name": "isotipo blanco.jpg",
+      "slug": "isotipo-blanco",
+      "w": 1800,
+      "h": 1336,
+      "alpha": false
+    },
+    {
+      "src": "/assets/sundae/logo-con-botella.webp",
+      "name": "logo con botella.jpg",
+      "slug": "logo-con-botella",
+      "w": 1800,
+      "h": 1166,
+      "alpha": false
+    },
+    {
+      "src": "/assets/sundae/logos-con-fondo.webp",
+      "name": "logos con fondo.jpg",
+      "slug": "logos-con-fondo",
+      "w": 1800,
+      "h": 1354,
+      "alpha": false
+    },
+    {
+      "src": "/assets/sundae/logotipo-azul.png",
+      "name": "logotipo azul.png",
+      "slug": "logotipo-azul",
+      "w": 1400,
+      "h": 300,
+      "alpha": true
+    },
+    {
+      "src": "/assets/sundae/logotipo-blanco.png",
+      "name": "logotipo blanco.png",
+      "slug": "logotipo-blanco",
+      "w": 1400,
+      "h": 300,
+      "alpha": true
+    },
+    {
+      "src": "/assets/sundae/packaging-caja-de-botella.webp",
+      "name": "packaging  caja de botella.jpg",
+      "slug": "packaging-caja-de-botella",
+      "w": 1800,
+      "h": 1607,
+      "alpha": false
+    },
+    {
+      "src": "/assets/sundae/paleta-de-colores.webp",
+      "name": "paleta de colores.jpg",
+      "slug": "paleta-de-colores",
+      "w": 1800,
+      "h": 432,
+      "alpha": false
+    },
+    {
+      "src": "/assets/sundae/publicidad.webp",
+      "name": "publicidad.jpg",
+      "slug": "publicidad",
+      "w": 1800,
+      "h": 1166,
+      "alpha": false
+    }
+  ],
+  "zorzal": [
+    {
+      "src": "/assets/zorzal/isotipos-de-ambos-colores.webp",
+      "name": "isotipos de ambos colores.jpg",
+      "slug": "isotipos-de-ambos-colores",
+      "w": 876,
+      "h": 1800,
+      "alpha": false
+    },
+    {
+      "src": "/assets/zorzal/logo-blanco.png",
+      "name": "logo blanco.png",
+      "slug": "logo-blanco",
+      "w": 1400,
+      "h": 757,
+      "alpha": true
+    },
+    {
+      "src": "/assets/zorzal/logo-terminado.png",
+      "name": "logo terminado.png",
+      "slug": "logo-terminado",
+      "w": 1400,
+      "h": 757,
+      "alpha": true
+    },
+    {
+      "src": "/assets/zorzal/medialuna.webp",
+      "name": "medialuna.jpg",
+      "slug": "medialuna",
+      "w": 1800,
+      "h": 1259,
+      "alpha": false
+    },
+    {
+      "src": "/assets/zorzal/mockup-caja.webp",
+      "name": "mockup caja.jpg",
+      "slug": "mockup-caja",
+      "w": 1300,
+      "h": 1800,
+      "alpha": false
+    },
+    {
+      "src": "/assets/zorzal/mockup-negocio.webp",
+      "name": "mockup negocio.jpg",
+      "slug": "mockup-negocio",
+      "w": 1200,
+      "h": 1800,
+      "alpha": false
+    },
+    {
+      "src": "/assets/zorzal/mockup-vaso.webp",
+      "name": "mockup vaso.jpg",
+      "slug": "mockup-vaso",
+      "w": 1300,
+      "h": 1800,
+      "alpha": false
+    },
+    {
+      "src": "/assets/zorzal/paleta-de-colores.webp",
+      "name": "paleta de colores.jpg",
+      "slug": "paleta-de-colores",
+      "w": 1800,
+      "h": 1173,
+      "alpha": false
+    },
+    {
+      "src": "/assets/zorzal/patrones-de-dos-colores.webp",
+      "name": "patrones de dos colores.jpg",
+      "slug": "patrones-de-dos-colores",
+      "w": 1800,
+      "h": 616,
+      "alpha": false
+    }
+  ]
+}
